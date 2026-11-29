@@ -1,5 +1,7 @@
 # Garde-corps double v1.2
 
+![Capture d'écran de l'application](<Capture d'écran 2026-11-29 222003.png>)
+
 Application Windows Forms (.NET Framework 4.7.2) pour aider au calcul de répartition des barreaux d’un garde-corps double.
 
 ## Fonctionnalités
