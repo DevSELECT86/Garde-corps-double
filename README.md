@@ -57,7 +57,3 @@ Puis elle conserve la solution valide qui :
 - Les entrées doivent être numériques.
 - Si aucune solution valide n’est trouvée, un message d’erreur est affiché.
 - L’application est orientée métier et dépend du schéma fourni dans l’interface.
-
-## Auteur
-
-Romu — Steco Ind. (Nov. 2025)
