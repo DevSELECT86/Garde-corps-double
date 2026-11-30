@@ -27,12 +27,6 @@ Application Windows Forms (.NET Framework 4.7.2) pour aider au calcul de répart
 - Visual Studio (avec le développement .NET desktop)
 - .NET Framework 4.7.2 Targeting Pack
 
-## Lancer le projet
-
-1. Ouvrir `Garde-corps doubles.slnx` dans Visual Studio.
-2. Définir le projet **Garde-corps doubles** en projet de démarrage.
-3. Compiler puis exécuter (`F5` ou `Ctrl+F5`).
-
 ## Utilisation
 
 1. Renseigner toutes les cases blanches de l’interface.
